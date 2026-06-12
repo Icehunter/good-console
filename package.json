@@ -8,10 +8,10 @@
     "test": "lab -t 100 -vLa code"
   },
   "dependencies": {
-    "hoek": "4.x.x",
-    "joi": "8.1.x",
+    "hoek": "6.x.x",
+    "joi": "18.2.x",
     "json-stringify-safe": "5.0.x",
-    "moment": "2.13.x"
+    "moment": "2.30.x"
   },
   "devDependencies": {
     "code": "3.x.x",
